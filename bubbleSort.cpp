@@ -7,3 +7,8 @@ void bubbleSort(int arr[],int n){
         }
     }
 }
+//Bubble Sort Algorithm Analysis
+//Time Complexity
+//Worst Case: O(n2)(when the list is sorted in reverse order)
+//Best Case: O(n)(when the list is already sorted)
+//Average-case: O(n2)
